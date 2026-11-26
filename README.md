@@ -4,6 +4,7 @@ Agent Skills ([agentskills.io](https://agentskills.io)) — portable across Clau
 
 ## Categories
 
+- [Communication](skills/communication/README.md)
 - [Creativity](skills/creativity/README.md)
 - [Engineering](skills/engineering/README.md)
 
